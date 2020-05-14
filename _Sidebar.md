@@ -39,9 +39,3 @@
 * [妙控键盘帽拆卸&清理](magic-keyboard-clean.md)
 * [美区AppleID注册](us-appleid-register.md)
 * [美区AppleID充值](us-appleid-recharge.md)
-
-- 文章
-- 软件
-- 前端
-- 后端
-- 其他
